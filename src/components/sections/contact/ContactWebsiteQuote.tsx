@@ -156,7 +156,7 @@ export default function ContactWebsiteQuote() {
 
                   <button
                     type="submit"
-                    className="w-full h-12 flex items-center justify-center gap-2 rounded-lg btn-primary bg-primary text-primary-foreground font-medium text-base cursor-pointer transition-transform active:scale-98"
+                    className="w-full h-12 flex items-center justify-center gap-2 rounded-full btn-primary font-medium text-base cursor-pointer transition-transform active:scale-98"
                   >
                     <StaggerText text="Get a Website Quote" />
                     <Send className="size-4" />

@@ -86,7 +86,7 @@ export default function HeroLakeTravis({
           >
             <a
               href={primaryButton.href}
-              className="flex items-center justify-center gap-2 h-12 px-7 text-base rounded-lg cursor-pointer btn-primary bg-primary text-primary-foreground font-medium transition-transform active:scale-95 shadow-lg"
+              className="flex items-center justify-center gap-2 h-12 px-7 text-base rounded-full cursor-pointer btn-primary font-medium transition-transform active:scale-95"
             >
               <StaggerText text={primaryButton.text} />
               <ArrowRight className="size-4 shrink-0" strokeWidth={2.5} />
@@ -94,7 +94,7 @@ export default function HeroLakeTravis({
             {secondaryButton && (
               <a
                 href={secondaryButton.href}
-                className="flex items-center justify-center h-12 px-7 text-base rounded-lg cursor-pointer btn-secondary bg-secondary text-secondary-foreground font-medium transition-transform active:scale-95 border border-[#c49c6c]/40 hover:border-[#c49c6c]"
+                className="flex items-center justify-center h-12 px-7 text-base rounded-full cursor-pointer btn-secondary font-medium transition-transform active:scale-95"
               >
                 <StaggerText text={secondaryButton.text} />
               </a>
