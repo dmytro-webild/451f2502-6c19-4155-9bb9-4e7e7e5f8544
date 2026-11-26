@@ -8,27 +8,23 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarCentered
           buttonStagger
-          logo="MERYDIAN"
+          logo="Longhorn Business Services"
           navItems={[
             {
-              name: "Services",
-              href: "#services"
+              name: "Websites",
+              href: "#websites"
             },
             {
-              name: "Results",
-              href: "#results"
+              name: "Our Process",
+              href: "#process"
             },
             {
-              name: "Pricing",
-              href: "#pricing"
-            },
-            {
-              name: "Team",
-              href: "#team"
+              name: "FAQ",
+              href: "#faq"
             }
           ]}
           ctaButton={{
-            text: "Book a Free Audit",
+            text: "Get a Website Quote",
             href: "#contact"
           }}
         />
@@ -38,22 +34,22 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer">
         <FooterSimpleReveal
-          brand="MERYDIAN"
+          brand="Longhorn Business Services"
           columns={[
             {
               title: "Services",
               items: [
                 {
-                  label: "What We Automate",
-                  href: "#services"
+                  label: "Websites",
+                  href: "#websites"
                 },
                 {
-                  label: "Results",
-                  href: "#results"
+                  label: "New Website",
+                  href: "#websites"
                 },
                 {
-                  label: "Pricing",
-                  href: "#pricing"
+                  label: "Website Rebuild",
+                  href: "#websites"
                 }
               ]
             },
@@ -61,15 +57,15 @@ export default function Layout() {
               title: "Company",
               items: [
                 {
-                  label: "Team",
-                  href: "#team"
+                  label: "Our Process",
+                  href: "#process"
                 },
                 {
-                  label: "Contact",
-                  href: "#contact"
+                  label: "FAQ",
+                  href: "#faq"
                 },
                 {
-                  label: "Book a Free Audit",
+                  label: "Get a Website Quote",
                   href: "#contact"
                 }
               ]
@@ -88,7 +84,7 @@ export default function Layout() {
               ]
             }
           ]}
-          copyright="© 2026 Merydian. All rights reserved."
+          copyright="© 2026 Longhorn Business Services. All rights reserved."
           links={[
             {
               label: "Terms",

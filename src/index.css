@@ -3,15 +3,15 @@
 @import "./styles/masks.css";
 
 :root {
-  --primary-cta: #00FFAB;
-  --primary-cta-text: #000000;
-  --secondary-cta: #1a1a1a;
-  --secondary-cta-text: #ffffffe6;
-  --background-accent: #00d5c7;
+  --primary-cta: #44ce90;
+  --primary-cta-text: #07150f;
+  --secondary-cta: #152a20;
+  --secondary-cta-text: #f4f0e6;
+  --background-accent: #c49c6c;
 
-  --background: #0a0a0a;
-  --foreground: #eeeded;
-  --card: #1a1a1a;
+  --background: #0c1813;
+  --foreground: #f4f0e6;
+  --card: #13251c;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -19,14 +19,14 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: oklch(0.1878 0 89.88);
-  --muted-foreground: oklch(0.9469 0.0006 17.18);
-  --accent: #737373;
-  --accent-foreground: oklch(0.1448 0 89.88);
+  --muted: #172f23;
+  --muted-foreground: #a4b9ab;
+  --accent: #c49c6c;
+  --accent-foreground: #f4f0e6;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: oklch(0.2411 0.0001 81.16);
-  --input: oklch(0.2411 0.0001 81.16);
+  --border: #1d3b2e;
+  --input: #1d3b2e;
   --ring: var(--primary-cta);
   --radius: 2rem;
 
@@ -149,11 +149,9 @@ h6 {
   border: 1px solid var(--color-secondary);
 }
 
-/* the page waits for the hero's loader: navbar and light rays fade up once it reveals */
-[data-section="navbar"],
-[data-section="hero"] > [aria-hidden="true"]:first-child {
-  opacity: 0;
-  transition: opacity 1.2s ease 0.4s;
+/* navbar is visible by default */
+[data-section="navbar"] {
+  opacity: 1;
 }
 
 /* keep the navbar's own height and background easing alongside the reveal fade, so it glides into its compact state */
