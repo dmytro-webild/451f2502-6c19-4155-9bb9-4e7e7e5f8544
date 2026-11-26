@@ -102,14 +102,14 @@ const NavbarCentered = ({ logo = "Studio", navItems = DEFAULT_NAV_ITEMS, ctaButt
           </div>
 
           <div className="flex items-center gap-2 xl:gap-3 2xl:gap-4">
-            <a href={ctaButton.href} className="flex items-center justify-center h-10 px-6 text-sm rounded-lg cursor-pointer btn-primary bg-primary text-primary-foreground">{buttonStagger ? <StaggerText text={ctaButton.text} /> : ctaButton.text}</a>
+            <a href={ctaButton.href} className="flex items-center justify-center h-10 px-6 text-sm rounded-full cursor-pointer btn-primary font-medium">{buttonStagger ? <StaggerText text={ctaButton.text} /> : ctaButton.text}</a>
 
             <div
-              className="flex md:hidden items-center justify-center shrink-0 size-10 rounded-lg cursor-pointer bg-primary text-primary-foreground"
+              className="flex md:hidden items-center justify-center shrink-0 size-10 rounded-full cursor-pointer btn-secondary"
               onClick={() => setMenuOpen(!menuOpen)}
             >
               <Plus
-                className={cn("w-1/2 h-1/2 text-primary-foreground transition-transform duration-300", menuOpen ? "rotate-45" : "rotate-0")}
+                className={cn("w-1/2 h-1/2 transition-transform duration-300", menuOpen ? "rotate-45" : "rotate-0")}
                 strokeWidth={1.5}
               />
             </div>
@@ -156,7 +156,7 @@ const NavbarCentered = ({ logo = "Studio", navItems = DEFAULT_NAV_ITEMS, ctaButt
             </div>
 
             <div className="mt-6">
-              <a href={ctaButton.href} className="flex items-center justify-center h-10 px-6 text-sm rounded-lg cursor-pointer btn-primary bg-primary text-primary-foreground w-full">{buttonStagger ? <StaggerText text={ctaButton.text} /> : ctaButton.text}</a>
+              <a href={ctaButton.href} className="flex items-center justify-center h-10 px-6 text-sm rounded-full cursor-pointer btn-primary font-medium w-full">{buttonStagger ? <StaggerText text={ctaButton.text} /> : ctaButton.text}</a>
             </div>
           </motion.div>
         )}
