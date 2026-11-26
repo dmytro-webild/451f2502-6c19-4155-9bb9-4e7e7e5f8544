@@ -21,7 +21,7 @@ interface HeroLakeTravisProps {
 
 export default function HeroLakeTravis({
   headline = "A website you’re proud to send customers to.",
-  supportingCopy = "We build websites for Austin-area businesses that make your services easy to understand and your team easy to reach. Starting fresh or replacing an outdated site? We can help with either.",
+  supportingCopy = "We build websites for small businesses nationwide that make your services easy to understand and your team easy to reach. Starting fresh or replacing an outdated site? We can help with either.",
   primaryButton = { text: "Get a Website Quote", href: "#contact" },
   secondaryButton = { text: "Explore Website Services", href: "#websites" },
 }: HeroLakeTravisProps) {
@@ -54,7 +54,7 @@ export default function HeroLakeTravis({
             className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0b1812]/95 border border-[#c49c6c]/60 text-[#c49c6c] text-xs font-medium tracking-wide shadow-md backdrop-blur-md"
           >
             <MapPin className="size-3.5 text-[#c49c6c] shrink-0" strokeWidth={2.5} />
-            <span>Austin, Texas & Surrounding Areas</span>
+            <span>100% Remote — Serving Businesses Nationwide</span>
           </motion.div>
 
           {/* Main Headline */}
@@ -110,7 +110,7 @@ export default function HeroLakeTravis({
           >
             {[
               { icon: Globe, label: "Web Design", color: "text-[#00d5c7]", border: "border-[#00d5c7]/60", delay: 0 },
-              { icon: Search, label: "Austin SEO", color: "text-[#c49c6c]", border: "border-[#c49c6c]/60", delay: 0.3 },
+              { icon: Search, label: "Nationwide SEO", color: "text-[#c49c6c]", border: "border-[#c49c6c]/60", delay: 0.3 },
               { icon: Zap, label: "100/100 Speed", color: "text-[#00FFAB]", border: "border-[#00FFAB]/60", delay: 0.6 },
               { icon: MessageSquare, label: "Instant Quotes", color: "text-[#00d5c7]", border: "border-[#00d5c7]/60", delay: 0.9 },
             ].map((item, idx) => {
@@ -197,10 +197,10 @@ export default function HeroLakeTravis({
               </div>
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="text-sm font-bold text-foreground tracking-wide">Austin Local SEO</span>
+                  <span className="text-sm font-bold text-foreground tracking-wide">Nationwide SEO</span>
                   <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-[#c49c6c]/20 text-[#c49c6c] border border-[#c49c6c]/40">Google #1</span>
                 </div>
-                <p className="text-xs text-foreground/80 font-medium">Be Found By Local Customers</p>
+                <p className="text-xs text-foreground/80 font-medium">Be Found By Customers Nationwide</p>
               </div>
             </div>
           </motion.div>

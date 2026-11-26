@@ -84,7 +84,7 @@ export default function Layout() {
               ]
             }
           ]}
-          copyright="© 2026 Longhorn Business Services. All rights reserved."
+          copyright="© 2026 Longhorn Business Services. Based in Texas. Serving businesses nationwide."
           links={[
             {
               label: "Terms",

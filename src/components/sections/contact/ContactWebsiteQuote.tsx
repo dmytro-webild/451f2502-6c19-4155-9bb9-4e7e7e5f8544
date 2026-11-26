@@ -39,7 +39,7 @@ export default function ContactWebsiteQuote() {
                 <div className="size-9 rounded-lg bg-[#13251c] border border-border flex items-center justify-center text-[#c49c6c]">
                   <MapPin className="size-4" />
                 </div>
-                <span>Serving Austin, Lake Travis, Round Rock & Central Texas</span>
+                <span>100% Remote — Serving Small Businesses Across the U.S.</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-foreground/85">
                 <div className="size-9 rounded-lg bg-[#13251c] border border-border flex items-center justify-center text-[#c49c6c]">
@@ -101,7 +101,7 @@ export default function ContactWebsiteQuote() {
                         id="email"
                         type="text"
                         required
-                        placeholder="sarah@austinbiz.com"
+                        placeholder="sarah@mycompany.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         className="w-full h-11 px-4 rounded-lg bg-background border border-border text-sm text-foreground focus:outline-none focus:border-primary transition-colors"
