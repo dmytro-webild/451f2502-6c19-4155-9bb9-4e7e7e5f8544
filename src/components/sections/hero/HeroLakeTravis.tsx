@@ -30,7 +30,7 @@ export default function HeroLakeTravis({
       {/* Background Lake Travis Image edge-to-edge with crisp image rendering */}
       <div className="absolute inset-0 w-full h-full">
         <img
-          src="https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1795660290604-70jzf7k0.png"
+          src="https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1795662611123-ucask7mh.png"
           alt="Lake Travis topography artwork"
           style={{ imageRendering: "-webkit-optimize-contrast" }}
           className="w-full h-full object-cover object-center lg:object-right select-none pointer-events-none filter contrast-[1.05]"
