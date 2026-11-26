@@ -14,7 +14,7 @@ export default function WebsitesSection() {
             A new website, or a fresh start for the one you have.
           </h2>
           <p className="text-base md:text-lg text-foreground/80 leading-relaxed text-balance">
-            Designed for Austin-area business owners who want a clean, professional online presence that converts visitors into customers.
+            Designed for small business owners nationwide who want a clean, professional online presence that converts visitors into customers.
           </p>
         </div>
 
@@ -50,7 +50,7 @@ export default function WebsitesSection() {
               </li>
               <li className="flex items-start gap-3 text-sm text-foreground/85">
                 <CheckCircle2 className="size-4 text-primary shrink-0 mt-0.5" />
-                <span>Local Austin search optimization and clear messaging</span>
+                <span>Search engine optimization and clear messaging nationwide</span>
               </li>
             </ul>
           </motion.div>
@@ -105,10 +105,10 @@ export default function WebsitesSection() {
             </div>
             <div>
               <p className="text-xs uppercase tracking-wider font-medium text-[#c49c6c] mb-1">
-                Built Around Your Business
+                Who We Serve Across The U.S.
               </p>
               <p className="text-base md:text-lg text-foreground/95 leading-relaxed font-normal">
-                "A contractor might need a project gallery and a quote form. A restaurant might need a menu, hours, and directions. We start with what your customers came to do."
+                "We work 100% remotely with small business owners and home service companies across the country — from contractors to local services. Wherever your business is, we start with what your customers came to do."
               </p>
             </div>
           </div>

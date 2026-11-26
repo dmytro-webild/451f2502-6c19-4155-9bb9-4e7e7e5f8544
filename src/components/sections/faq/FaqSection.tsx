@@ -16,7 +16,7 @@ export default function FaqSection() {
     },
     {
       question: "Will our website look and work great on mobile phones?",
-      answer: "Yes, 100%. Over 60% of small business website traffic in Austin comes from smartphones. We design every page phone-first so your site loads fast and makes calling or booking effortless."
+      answer: "Yes, 100%. Over 60% of small business website traffic comes from smartphones. We design every page phone-first so your site loads fast and makes calling or booking effortless."
     },
     {
       question: "Do I need to write the text or provide photos?",
