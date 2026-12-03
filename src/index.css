@@ -203,7 +203,8 @@ h6 {
 }
 
 /* once scrolled, the bar is frosted glass rather than a solid fill */
-[data-section="navbar"].h-15 {
+[data-section="navbar"].h-15,
+[data-section="navbar"].scrolled {
   background-color: color-mix(in srgb, var(--background) 45%, transparent);
   backdrop-filter: blur(16px) saturate(140%);
   border-bottom-color: color-mix(in srgb, var(--foreground) 8%, transparent);

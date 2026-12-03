@@ -2,13 +2,15 @@ import { Outlet } from "react-router-dom";
 import NavbarCentered from "@/components/navbars/NavbarCentered";
 import FooterSimpleReveal from "@/components/sections/footer/FooterSimpleReveal";
 
+const LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269073861-hgou4epg.png";
+
 export default function Layout() {
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground">
       <header data-webild-section="Header">
         <NavbarCentered
           buttonStagger
-          logo="Longhorn Business Services"
+          logoSrc={LOGO_SRC}
           navItems={[
             {
               name: "Websites",
@@ -34,7 +36,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer">
         <FooterSimpleReveal
-          brand="Longhorn Business Services"
+          logoSrc={LOGO_SRC}
           columns={[
             {
               title: "Services",

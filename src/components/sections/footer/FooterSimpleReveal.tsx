@@ -35,13 +35,17 @@ const FooterBottomLink = ({ label, href, onClick }: FooterLink) => {
   );
 };
 
+const DEFAULT_LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269073861-hgou4epg.png";
+
 const FooterSimpleReveal = ({
   brand,
+  logoSrc = DEFAULT_LOGO_SRC,
   columns,
   copyright,
   links,
 }: {
-  brand: string;
+  brand?: string;
+  logoSrc?: string;
   columns: FooterColumn[];
   copyright: string;
   links: FooterLink[];
@@ -86,7 +90,17 @@ const FooterSimpleReveal = ({
         >
           <div className="w-full max-w-6xl px-6 mx-auto">
             <div className="flex flex-col md:flex-row gap-10 md:gap-0 justify-between items-start mb-10">
-              <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold">{brand}</h2>
+              {logoSrc ? (
+                <a href="/" className="inline-block shrink-0 focus:outline-none" aria-label="Longhorn Business Services">
+                  <img
+                    src={logoSrc}
+                    alt="Longhorn Business Services"
+                    className="w-[205px] md:w-[270px] h-auto aspect-[4.5/1] object-contain"
+                  />
+                </a>
+              ) : (
+                <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold">{brand}</h2>
+              )}
 
               <div className="w-full md:w-fit flex flex-wrap gap-y-10 md:gap-12">
                 {columns.map((column) => (

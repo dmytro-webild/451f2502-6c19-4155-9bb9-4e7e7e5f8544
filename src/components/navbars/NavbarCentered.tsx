@@ -9,8 +9,11 @@ import StaggerText from "@/components/animation/StaggerText";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
+const DEFAULT_LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269073861-hgou4epg.png";
+
 interface NavbarCenteredProps {
   logo?: string;
+  logoSrc?: string;
   navItems?: { name: string; href: string }[];
   ctaButton?: { text: string; href: string };
   buttonStagger?: boolean;
@@ -44,7 +47,7 @@ const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string, on
   onClose?.();
 };
 
-const NavbarCentered = ({ logo = "Studio", navItems = DEFAULT_NAV_ITEMS, ctaButton = DEFAULT_CTA, buttonStagger }: NavbarCenteredProps) => {
+const NavbarCentered = ({ logo, logoSrc = DEFAULT_LOGO_SRC, navItems = DEFAULT_NAV_ITEMS, ctaButton = DEFAULT_CTA, buttonStagger }: NavbarCenteredProps) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -82,11 +85,21 @@ const NavbarCentered = ({ logo = "Studio", navItems = DEFAULT_NAV_ITEMS, ctaButt
         data-section="navbar"
         className={cn(
           "fixed z-1000 top-0 left-0 w-full transition-all duration-500 ease-in-out",
-          isScrolled ? "h-15 bg-background/80 backdrop-blur-sm" : "h-20 bg-background/0 backdrop-blur-0"
+          isScrolled ? "h-20 scrolled bg-background/80 backdrop-blur-sm" : "h-20 bg-background/0 backdrop-blur-0"
         )}
       >
         <div className="relative mx-auto flex items-center justify-between h-full w-full max-w-6xl px-6">
-          <a href="/" className="text-xl font-medium text-foreground">{logo}</a>
+          <a href="/" className="inline-block shrink-0 focus:outline-none" aria-label="Longhorn Business Services">
+            {logoSrc ? (
+              <img
+                src={logoSrc}
+                alt="Longhorn Business Services"
+                className="w-[205px] md:w-[270px] h-auto aspect-[4.5/1] object-contain"
+              />
+            ) : (
+              <span className="text-xl font-medium text-foreground">{logo}</span>
+            )}
+          </a>
 
           <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-6">
             {navItems.map((item) => (
