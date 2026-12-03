@@ -2,7 +2,8 @@ import { Outlet } from "react-router-dom";
 import NavbarCentered from "@/components/navbars/NavbarCentered";
 import FooterSimpleReveal from "@/components/sections/footer/FooterSimpleReveal";
 
-const LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269073861-hgou4epg.png";
+const HEADER_LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269073861-hgou4epg.png";
+const FOOTER_LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269420106-randod8n.png";
 
 export default function Layout() {
   return (
@@ -10,7 +11,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarCentered
           buttonStagger
-          logoSrc={LOGO_SRC}
+          logoSrc={HEADER_LOGO_SRC}
           navItems={[
             {
               name: "Websites",
@@ -36,7 +37,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer">
         <FooterSimpleReveal
-          logoSrc={LOGO_SRC}
+          logoSrc={FOOTER_LOGO_SRC}
           columns={[
             {
               title: "Services",

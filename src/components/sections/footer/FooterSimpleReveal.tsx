@@ -35,7 +35,7 @@ const FooterBottomLink = ({ label, href, onClick }: FooterLink) => {
   );
 };
 
-const DEFAULT_LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269073861-hgou4epg.png";
+const DEFAULT_LOGO_SRC = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796269420106-randod8n.png";
 
 const FooterSimpleReveal = ({
   brand,
